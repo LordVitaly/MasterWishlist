@@ -1,0 +1,36 @@
+# Collection files, private handoffs, and local state
+/data/
+**/data/
+**/backups/
+**/handoffs/
+**/imports/
+**/logs/
+**/last_database.txt
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.xlsx
+*.xlsm
+*.tsv
+*.csv
+!app/examples/master_wishlist_template.csv
+*.zip
+*.log
+*.lock
+.env
+.env.*
+
+# Python and build output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+*.exe
+*.dll
+*.pyd
